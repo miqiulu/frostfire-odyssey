@@ -43,7 +43,7 @@ The GIF below shows the ice zones, fire zones, temperature bar, platforms, coins
 
 Enter a level from the title screen, cross the platforms, and reach the green exit. Some levels also require a target number of coins.
 
-1. Click `Start` on the title screen to begin at level 1. Click `Select` to open level selection
+1. Click `Start` on the title screen to begin at level 1
 2. Use `A` or `D` to move between platforms and watch the landing position ahead
 3. Move through ice or fire zones to prepare the temperature for the route
 4. In levels with a coin target, collect the required number before reaching the exit
@@ -67,7 +67,7 @@ The character starts at temperature 50. Jumps are lower near 50 and higher farth
 | --- | --- | --- |
 | Move left | `A` | Walk left |
 | Move right | `D` | Walk right |
-| Select a menu option | Left mouse button | Click `Start` for the main route or `Select` for level selection |
+| Select a menu option | Left mouse button | Click `Start` on the title screen to enter level 1 |
 | Jump | Automatic | In levels with jumping enabled, the character jumps while standing on the ground |
 
 ## Coins, exits, and hazards
@@ -109,7 +109,7 @@ Frostfire_Odyssey/
 └── UnityCrashHandler64.exe
 ```
 
-The playable package is for Windows x86-64. The current main route is `Start` → `1` → `2` → … → `15` → `Finish`, and the `Select` button on the title screen opens level selection.
+The playable package is for Windows x86-64. The current main route is `Start` → `1` → `2` → … → `15` → `Finish`.
 
 ### File integrity
 
@@ -159,7 +159,7 @@ Local Unity caches such as `Library`, `Logs`, `UserSettings`, and IDE project fi
 - Windows x86-64 playable release
 - 15 numbered levels
 - Main route from `Start` through levels 1 to 15, then `Finish`
-- Title screen and level-selection entry point
+- Title screen and main-route start entry point
 
 ## Feedback
 
